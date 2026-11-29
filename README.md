@@ -197,7 +197,7 @@ List and details: [rules/06-cad-access.md](rules/06-cad-access.md).
 | CAD program | How the AI works with it |
 | :--- | :--- |
 | Fusion · Inventor · SolidWorks · CATIA · Onshape · FreeCAD | 🔌 MCP server if connected, otherwise 📝 step-by-step instructions |
-| CadQuery · build123d · OpenSCAD · JSCAD (code) | 🐍 The AI writes and runs a script in `project/cad/` (same bracket in [Python](examples/MB001-wall-bracket/cad/mb001_bracket.py), [OpenSCAD](examples/MB001-wall-bracket/cad/mb001_bracket.scad), [JavaScript](examples/MB001-wall-bracket/cad/mb001_bracket.js); built in CI on Windows, macOS and Linux) |
+| [CadQuery](https://github.com/CadQuery/cadquery) · [build123d](https://github.com/gumyr/build123d) · [OpenSCAD](https://openscad.org) · [JSCAD](https://github.com/jscad/OpenJSCAD.org) (code) | 🐍 The AI writes and runs a script in `project/cad/` (same bracket in [Python](examples/MB001-wall-bracket/cad/mb001_bracket.py), [OpenSCAD](examples/MB001-wall-bracket/cad/mb001_bracket.scad), [JavaScript](examples/MB001-wall-bracket/cad/mb001_bracket.js); built in CI on Windows, macOS and Linux) |
 | Anything else | 📝 Step-by-step instructions; you send screenshots or files back |
 
 ## 📁 Files

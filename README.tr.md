@@ -201,7 +201,7 @@ Liste ve ayrıntılar: [rules/06-cad-access.md](rules/06-cad-access.md).
 | CAD programı | Yapay zeka nasıl çalışır |
 | :--- | :--- |
 | Fusion · Inventor · SolidWorks · CATIA · Onshape · FreeCAD | 🔌 Bağlıysa MCP sunucusu, değilse 📝 adım adım tarif |
-| CadQuery · build123d · OpenSCAD · JSCAD (kod) | 🐍 Yapay zeka `project/cad/` içine betik yazar ve çalıştırır (aynı braket [Python](examples/MB001-wall-bracket/cad/mb001_bracket.py), [OpenSCAD](examples/MB001-wall-bracket/cad/mb001_bracket.scad), [JavaScript](examples/MB001-wall-bracket/cad/mb001_bracket.js) ile; CI'da Windows, macOS ve Linux'ta derlenir) |
+| [CadQuery](https://github.com/CadQuery/cadquery) · [build123d](https://github.com/gumyr/build123d) · [OpenSCAD](https://openscad.org) · [JSCAD](https://github.com/jscad/OpenJSCAD.org) (kod) | 🐍 Yapay zeka `project/cad/` içine betik yazar ve çalıştırır (aynı braket [Python](examples/MB001-wall-bracket/cad/mb001_bracket.py), [OpenSCAD](examples/MB001-wall-bracket/cad/mb001_bracket.scad), [JavaScript](examples/MB001-wall-bracket/cad/mb001_bracket.js) ile; CI'da Windows, macOS ve Linux'ta derlenir) |
 | Diğerleri | 📝 Adım adım tarif; siz ekran görüntüsü veya dosya gönderirsiniz |
 
 ## 📁 Dosyalar
