@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.6.3 — 2026-11-30
+
+- build123d listed as code-based CAD (`rules/06`, READMEs, `llms.txt`).
+- CONTRIBUTING: a new rule line only with evidence that an AI got it wrong
+  without it (issue #1). Start-up reading unchanged.
+
 ## v0.6.2 — 2026-11-26
 
 - DFM-16: FDM screws M5 and smaller get no modelled thread; the AI asks once
