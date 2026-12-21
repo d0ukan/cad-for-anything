@@ -24,6 +24,7 @@ Kept by the Manager. Approved at G0. Write "decide later" for open items.
 | :--- | :--- |
 | Load (N), direction, static/dynamic | |
 | Safety factor | |
+| Analysis (none / hand / FEA / CFD, `rules/07`) | none |
 | Temperature range (°C) | |
 | Outdoor / UV / water / chemicals | |
 | Safety-critical? (AI-01) | no |

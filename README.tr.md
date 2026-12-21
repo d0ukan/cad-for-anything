@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/d0ukan/cad-for-anything/actions/workflows/ci.yml"><img src="https://github.com/d0ukan/cad-for-anything/actions/workflows/ci.yml/badge.svg" alt="ci"></a>
-  <img src="https://img.shields.io/badge/s%C3%BCr%C3%BCm-v0.6.3-1d4f7a" alt="sürüm v0.6.3">
+  <img src="https://img.shields.io/badge/s%C3%BCr%C3%BCm-v0.6.4-1d4f7a" alt="sürüm v0.6.4">
   <a href="LICENSE"><img src="https://img.shields.io/badge/lisans-MIT-green" alt="MIT lisansı"></a>
   <img src="https://img.shields.io/badge/python-3.10%2B-3776ab?logo=python&logoColor=white" alt="Python 3.10+">
   <img src="https://img.shields.io/badge/ba%C4%9F%C4%B1ml%C4%B1l%C4%B1k-yok-brightgreen" alt="bağımlılık yok">
@@ -50,7 +50,8 @@ Kural dosyaları İngilizcedir; yapay zeka sizinle Türkçe konuşabilir.
 - 🚦 **Üç kapı, hepsini siz onaylarsınız:** G0 gereksinimler → G1 tasarım →
   RELEASE üretim dosyaları.
 - 📏 **Kimlikli kısa kurallar** [rules/](rules/README.md) altında: malzeme (MAT),
-  tolerans (TOL), DFM, çizim (DWG), adlandırma (REV), CAD erişimi (CAD).
+  tolerans (TOL), DFM, çizim (DWG), adlandırma (REV), CAD erişimi (CAD),
+  analiz (ANA).
 - 🌳 **Parça listesi / ürün ağacı:** `project/bom.csv`; `cadctl.py bom` kontrol
   eder ve ağacı çizer (bkz. [örnek](examples/MB001-wall-bracket/README.md)).
 - 🗂️ **Git isteğe bağlı:** Lokal bir klasör olarak bir AI istemcisiyle
@@ -203,6 +204,14 @@ Liste ve ayrıntılar: [rules/06-cad-access.md](rules/06-cad-access.md).
 | Fusion · Inventor · SolidWorks · CATIA · Onshape · FreeCAD | 🔌 Bağlıysa MCP sunucusu, değilse 📝 adım adım tarif |
 | [CadQuery](https://github.com/CadQuery/cadquery) · [build123d](https://github.com/gumyr/build123d) · [OpenSCAD](https://openscad.org) · [JSCAD](https://github.com/jscad/OpenJSCAD.org) (kod) | 🐍 Yapay zeka `project/cad/` içine betik yazar ve çalıştırır (aynı braket [Python](examples/MB001-wall-bracket/cad/mb001_bracket.py), [OpenSCAD](examples/MB001-wall-bracket/cad/mb001_bracket.scad), [JavaScript](examples/MB001-wall-bracket/cad/mb001_bracket.js) ile; CI'da Windows, macOS ve Linux'ta derlenir) |
 | Diğerleri | 📝 Adım adım tarif; siz ekran görüntüsü veya dosya gönderirsiniz |
+
+## 🧮 Analiz (isteğe bağlı)
+
+Sadece **siz** isterseniz; yapay zeka kendiliğinden yapmaz. Seçiminizi
+`requirements.md` → Analysis satırına yazın: yok, elle hesap, FEA (dayanım) veya
+CFD (hava, su, ısı akışı). Önce elle hesap; FEA CAD programınızda (Fusion,
+SolidWorks, Inventor, Onshape), ücretsiz FreeCAD FEM ile ya da topluluk MCP
+sunucusuyla. Ayrıntılar ve araçlar: [rules/07-analysis.md](rules/07-analysis.md).
 
 ## 📁 Dosyalar
 

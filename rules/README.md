@@ -11,6 +11,7 @@ Open a file only at the step that needs it.
 | [04-drawings-delivery.md](04-drawings-delivery.md) | DWG | After G1, before export |
 | [05-naming-revision.md](05-naming-revision.md) | REV | Project start and every export |
 | [06-cad-access.md](06-cad-access.md) | CAD | After the user names the CAD program (MCP check, known servers) |
+| [07-analysis.md](07-analysis.md) | ANA | Only if the user wants analysis (FEA, CFD) |
 
 ## General rules (always)
 

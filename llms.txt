@@ -15,6 +15,7 @@
 - [rules/04-drawings-delivery.md](https://raw.githubusercontent.com/d0ukan/cad-for-anything/main/rules/04-drawings-delivery.md): STEP, STL, PDF drawing, DXF delivery (DWG).
 - [rules/05-naming-revision.md](https://raw.githubusercontent.com/d0ukan/cad-for-anything/main/rules/05-naming-revision.md): File names and revisions (REV).
 - [rules/06-cad-access.md](https://raw.githubusercontent.com/d0ukan/cad-for-anything/main/rules/06-cad-access.md): CAD access check, known MCP servers (CAD).
+- [rules/07-analysis.md](https://raw.githubusercontent.com/d0ukan/cad-for-anything/main/rules/07-analysis.md): optional strength (FEA) and flow (CFD) analysis, only when the user wants it
 
 ## Optional
 - [examples/MB001-wall-bracket/README.md](https://raw.githubusercontent.com/d0ukan/cad-for-anything/main/examples/MB001-wall-bracket/README.md): Small filled example.

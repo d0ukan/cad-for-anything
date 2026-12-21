@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/d0ukan/cad-for-anything/actions/workflows/ci.yml"><img src="https://github.com/d0ukan/cad-for-anything/actions/workflows/ci.yml/badge.svg" alt="ci"></a>
-  <img src="https://img.shields.io/badge/version-v0.6.3-1d4f7a" alt="version v0.6.3">
+  <img src="https://img.shields.io/badge/version-v0.6.4-1d4f7a" alt="version v0.6.4">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/python-3.10%2B-3776ab?logo=python&logoColor=white" alt="Python 3.10+">
   <img src="https://img.shields.io/badge/dependencies-none-brightgreen" alt="no dependencies">
@@ -48,7 +48,8 @@ on **Windows, macOS and Linux**.
 - 🚦 **Three gates, all approved by you:** G0 requirements → G1 design →
   RELEASE manufacturing files.
 - 📏 **Short rules with IDs** in [rules/](rules/README.md): material (MAT),
-  tolerances (TOL), DFM, drawings (DWG), naming (REV), CAD access (CAD).
+  tolerances (TOL), DFM, drawings (DWG), naming (REV), CAD access (CAD),
+  analysis (ANA).
 - 🌳 **Parts list / product tree:** `project/bom.csv`, checked and drawn by
   `cadctl.py bom` (see the [example](examples/MB001-wall-bracket/README.md)).
 - 🗂️ **Git optional:** works as a plain local folder with an AI client
@@ -199,6 +200,14 @@ List and details: [rules/06-cad-access.md](rules/06-cad-access.md).
 | Fusion · Inventor · SolidWorks · CATIA · Onshape · FreeCAD | 🔌 MCP server if connected, otherwise 📝 step-by-step instructions |
 | [CadQuery](https://github.com/CadQuery/cadquery) · [build123d](https://github.com/gumyr/build123d) · [OpenSCAD](https://openscad.org) · [JSCAD](https://github.com/jscad/OpenJSCAD.org) (code) | 🐍 The AI writes and runs a script in `project/cad/` (same bracket in [Python](examples/MB001-wall-bracket/cad/mb001_bracket.py), [OpenSCAD](examples/MB001-wall-bracket/cad/mb001_bracket.scad), [JavaScript](examples/MB001-wall-bracket/cad/mb001_bracket.js); built in CI on Windows, macOS and Linux) |
 | Anything else | 📝 Step-by-step instructions; you send screenshots or files back |
+
+## 🧮 Analysis (optional)
+
+Only if **you** want it: the AI never runs it on its own. Write your choice in
+`requirements.md` → Analysis: none, hand check, FEA (strength) or CFD (air,
+water, heat flow). Hand check first; FEA in your CAD program (Fusion,
+SolidWorks, Inventor, Onshape), free with FreeCAD FEM, or through a community
+MCP server. Details and tools: [rules/07-analysis.md](rules/07-analysis.md).
 
 ## 📁 Files
 

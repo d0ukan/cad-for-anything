@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.6.4 — 2026-12-22
+
+- `rules/07-analysis.md` (ANA-01…07): optional strength (FEA) and flow (CFD)
+  analysis, only when the user chooses it; hand check first, result checks,
+  tools and community MCP servers. `requirements.md` gets an Analysis row.
+- Start-up reading: one index row in `rules/README.md` (~25 tokens).
+
 ## v0.6.3 — 2026-11-30
 
 - build123d listed as code-based CAD (`rules/06`, READMEs, `llms.txt`).
