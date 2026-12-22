@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.6.5 — 2026-12-22
+
+- READMEs rewritten: shorter and simpler, one diagram, fewer badges.
+- Animated demo (`assets/demo.gif`, `assets/demo.tr.gif`, ~430 KB each):
+  requirements → sketch → 3D model → stress analysis → release of the
+  MB001 bracket. Start-up reading unchanged.
+
 ## v0.6.4 — 2026-12-22
 
 - `rules/07-analysis.md` (ANA-01…07): optional strength (FEA) and flow (CFD)
